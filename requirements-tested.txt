@@ -1,0 +1,19 @@
+# Versions used for the successful 14-test run; semantic packages are optional.
+scikit-learn==1.9.1
+streamlit==1.67.0
+pandas==3.1.1
+numpy==2.5.5
+altair==6.3.0
+pymorphy3==2.0.6
+fastapi==0.167.0
+uvicorn==0.54.0
+httpx==0.28.1
+sentence-transformers==6.3.0
+transformers==5.27.0
+torch==2.15.0
+tokenizers==0.23.3
+safetensors==0.8.0
+huggingface-hub==2.7.0
+scipy==1.18.1
+pydantic==2.12.5
+starlette==1.10.0

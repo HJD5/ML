@@ -1,0 +1,9 @@
+scikit-learn>=1.7,<2
+streamlit>=1.50,<2
+pandas>=2.2,<4
+numpy>=2,<3
+altair>=5,<7
+pymorphy3>=2,<3
+fastapi>=0.115,<1
+uvicorn>=0.30,<1
+httpx>=0.28,<1

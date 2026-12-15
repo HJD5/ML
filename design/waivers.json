@@ -1,0 +1,5 @@
+[
+  {"check":"no-visual","target":"section#workspace","reason":"This is the live research application itself: file input, model controls, article list and interactive results. It is not a marketing feature requiring a photograph or a role=img mock; marking its interactive form as an image would damage accessibility."},
+  {"check":"container-edges","target":"section#methodology > div.mo-io__stage","reason":"The unmodified, dealt iris-opens kit moment inserts this temporary cover stage as a sibling of .wrap. Its intended overlay has its own z-index and insets. The actual content remains on the page grid; kit files are unchanged."},
+  {"check":"sparse","target":"#methodology","reason":"The layout checker measures the temporary stage of the unmodified iris-opens kit moment instead of all methodology content. Desktop screenshots show the explanation, three method steps, and the measured benchmark table occupying the section."}
+]

@@ -1,0 +1,325 @@
+{
+ "start": "2026-12-11T12:38:49.568Z",
+ "round": 1,
+ "idle": 0,
+ "errors": 0,
+ "status": "pass",
+ "history": [
+  {
+   "at": "2026-12-11T13:02:09.952Z",
+   "mode": "manual",
+   "status": "fail",
+   "fails": 12,
+   "round": 1,
+   "reused": false,
+   "stopHookActive": false
+  },
+  {
+   "at": "2026-12-11T13:05:01.813Z",
+   "mode": "manual",
+   "status": "pass",
+   "fails": 0,
+   "round": 1,
+   "reused": false,
+   "stopHookActive": false
+  }
+ ],
+ "max": 3,
+ "marker": {
+  "page": null,
+  "url": "http://127.0.0.1:8502/",
+  "root": null,
+  "kind": "software",
+  "category": "Ғылыми мақалаларды топтастыру",
+  "primary": "Мақалаларды топтастыру",
+  "rounds": 3,
+  "start": "2026-12-11T12:38:49.568Z",
+  "by": "gate.mjs --start"
+ },
+ "manual": true,
+ "roundKey": "a51c76e00167da1a:da39a3ee",
+ "roundFree": false,
+ "idleFree": false,
+ "blockKey": null,
+ "fp": "69dd431ded32f118",
+ "page": "http://127.0.0.1:8502/",
+ "found": {
+  "fails": [
+   {
+    "check": "no-visual",
+    "where": "section#workspace \"Мақалалармен жұмыс\"",
+    "msg": "no picture, effect or mock in this section; a feature section needs a visual",
+    "fix": "give the section a visual: a UI fragment on a ground, real icons, or a photograph that fits",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "no-visual"
+    ],
+    "wheres": [
+     "section#workspace \"Мақалалармен жұмыс\""
+    ]
+   },
+   {
+    "check": "container-edges",
+    "where": "section#methodology > div.mo-io__stage",
+    "msg": "a child of section 3 beside its .wrap is no valid background layer: not img, picture, video or canvas; does not span the screen from 0 to 1440px; z-index 20, not 0 (SR-6)",
+    "fix": "build the page as header.nav, a main of sections (each one in-flow .wrap plus background layers) and footer.closing",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "container-edges"
+    ],
+    "wheres": [
+     "section#methodology > div.mo-io__stage"
+    ]
+   },
+   {
+    "check": "sparse",
+    "where": "#methodology section.section.ground-surface \"Модельдің нәтижесін тексеруМақал\"",
+    "msg": "its content fills 26% of its screen; merge it or give it its visual (0.55 is the aim)",
+    "fix": "fill the section or make it a screen shorter",
+    "widths": [
+     1440
+    ],
+    "from": "layout",
+    "ids": [
+     "sparse"
+    ],
+    "wheres": [
+     "#methodology section.section.ground-surface \"Модельдің нәтижесін тексеруМақал\""
+    ]
+   }
+  ],
+  "warns": [
+   {
+    "check": "flush",
+    "where": "section#methodology > div.mo-io__stage > div.mo-io__cover",
+    "msg": "its first line sits 17px under the top edge of section#methodology, where the ground changes",
+    "fix": "give the section its padding at the edge where the ground changes (the closing call keeps a clear gap above the footer)",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "copy-headline",
+    "where": "h1#hero-title \"Ғылыми мақалаларды топтастыру\"",
+    "msg": "\"Ғылыми мақалаларды топтастыру\": no category known to check it against (pass --category, or write the <title> as \"Name: what it is for whom\")",
+    "fix": "put the category noun in the h1 (and who it is for, or where), in 2 to 8 words",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "copy-buttons",
+    "where": "div.hero-text.grid > div.hero__text.span-5 > div.btn-row > a.btn.btn--secondary \"CSV жүктеп алу\"",
+    "msg": "\"CSV жүктеп алу\" does not start with a verb (book, buy, try, start, get, see...)",
+    "fix": "label buttons with a verb and what the visitor gets (\"Book a room\", \"Start free trial\")",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "section-gaps",
+    "where": "main#top > section.hero.hero--collage / section#workspace",
+    "msg": "177px between these sections, -44% against the median 314px",
+    "fix": "use one gap between sections (all within 25% of each other)",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "section-gaps",
+    "where": "section#workspace / section#methodology",
+    "msg": "502px between these sections, +60% against the median 314px of gaps at a change of ground",
+    "fix": "use one gap between sections (all within 25% of each other)",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "section-gaps",
+    "where": "section#methodology / footer#contact",
+    "msg": "uneven space at the edge of a band: 113px outside its edge, 201px inside it (the space on either side of a change of ground reads as one gap only when the two match)",
+    "fix": "use one gap between sections (all within 25% of each other)",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "links",
+    "where": "a#export-link \"Нәтижені ZIP жүктеу\"",
+    "msg": "\"Нәтижені ZIP жүктеу\" goes to #workspace, the block it already sits in",
+    "fix": "point every link at a real section, page or file",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "copy-length",
+    "where": "section#methodology \"Модельдің нәтижесін тексеру\"",
+    "msg": "1 section over 90 words a screen outside the UI mocks (\"Модельдің нәтижесін текс\" 91); 53 words a screen across the page (210 words in 4 screens): a tech page says it in about 80 or fewer",
+    "fix": "cut every section to its heading, one line and the product UI: the UI says the rest; no second paragraph, no list of feature sentences",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "button-contrast",
+    "where": "div.hero-text.grid > div.hero__text.span-5 > div.btn-row > a.btn.btn--secondary \"CSV жүктеп алу\"",
+    "msg": "the button \"CSV жүктеп алу\" (#ebebeb) stands only 1.19:1 off the ground around it: it reads as part of the ground, or as switched off",
+    "fix": "give the button a fill that stands at least 1.5:1 off what is around it, or an outline in the ink",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "skip-link",
+    "where": "header.nav > div.wrap.nav__bar > a.skip-link:nth-of-type(1) \"Негізгі мазмұнға өту\"",
+    "msg": "the first Tab stop is \"Негізгі мазмұнға өту\", not a skip link: a keyboard user tabs through the whole nav on every visit",
+    "fix": "add the starter's skip link as the header's first child: <a class=\"skip-link\" href=\"#top\">Skip to content</a>",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "action-repeat",
+    "where": "header.nav > div.wrap.nav__bar > div.nav__actions > a.btn.btn--primary \"мақалаларды топтастыру\"",
+    "msg": "\"мақалаларды топтастыру\" shows 2 times on the first screen at 1440px (nav, hero): the nav's button and the hero's; nothing else on the screen may repeat it",
+    "fix": "show the action once a screen besides the nav's button: the hero's, the close's or the phone bar's, never all at once",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "container-edges",
+    "where": "section#methodology > div.mo-io__stage > div.mo-io__cover",
+    "msg": "a box runs 17-1422px, outside the container lines of section 3 at 80-1360px: full width is for background layers and grounds only (it is in a scroll scene: told as a WARN) (SR-6)",
+    "fix": "keep it inside the container lines (.wrap): full width is for background layers and grounds only",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "split-pair",
+    "where": "section#methodology > div.wrap > div.methodology-grid \"Мақалаларды оқытуға және тексеруге бөлек\"",
+    "msg": "the split's left column starts with a picture or a box, not text: text left, the visual right, on every split (it is in a scroll scene: told as a WARN) (SR-8)",
+    "fix": "put the text in the left column and the visual in the right, on every split",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "button-styles",
+    "where": "div.wrap > div.closing__cta.close--word > div.closing-head > a.btn.btn--primary \"Мақалаларды топтастыру\"",
+    "msg": "on the phone 3 buttons run the full width of their column, but  \"Мақалаларды топтастыру\" is 256px of 342px: one action in two sizes",
+    "fix": "give every button the same width rule on the phone: all full width, or all at their own width",
+    "widths": [
+     390
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "hole",
+    "where": "section#methodology \"Модельдің нәтижесін тексеру\"",
+    "msg": "an empty hole 176x288px inside the section (34% of the screen's height), with content above and below it",
+    "fix": "close the empty space: move the content together, or give the space the visual it lacks",
+    "widths": [
+     390
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "copy-stat-strip",
+    "msg": "stat strip x1",
+    "fix": "a strip only of figures the brief gives (a price, hours, a count); otherwise put each number in the sentence it proves, or leave it out (references/copy-tells.md)",
+    "widths": [],
+    "from": "copy",
+    "where": "copy x1: \"0.677 / 0.370 / 0.237...\"",
+    "exact": false
+   }
+  ],
+  "crashed": [],
+  "seconds": {
+   "consistency": 91,
+   "layout": 5
+  }
+ },
+ "open": [],
+ "waived": [
+  {
+   "check": "no-visual",
+   "where": "section#workspace \"Мақалалармен жұмыс\"",
+   "msg": "no picture, effect or mock in this section; a feature section needs a visual",
+   "fix": "give the section a visual: a UI fragment on a ground, real icons, or a photograph that fits",
+   "widths": [
+    1440,
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "no-visual"
+   ],
+   "wheres": [
+    "section#workspace \"Мақалалармен жұмыс\""
+   ],
+   "reason": "This is the live research application itself: file input, model controls, article list and interactive results. It is not a marketing feature requiring a photograph or a role=img mock; marking its interactive form as an image would damage accessibility."
+  },
+  {
+   "check": "container-edges",
+   "where": "section#methodology > div.mo-io__stage",
+   "msg": "a child of section 3 beside its .wrap is no valid background layer: not img, picture, video or canvas; does not span the screen from 0 to 1440px; z-index 20, not 0 (SR-6)",
+   "fix": "build the page as header.nav, a main of sections (each one in-flow .wrap plus background layers) and footer.closing",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "container-edges"
+   ],
+   "wheres": [
+    "section#methodology > div.mo-io__stage"
+   ],
+   "reason": "The unmodified, dealt iris-opens kit moment inserts this temporary cover stage as a sibling of .wrap. Its intended overlay has its own z-index and insets. The actual content remains on the page grid; kit files are unchanged."
+  },
+  {
+   "check": "sparse",
+   "where": "#methodology section.section.ground-surface \"Модельдің нәтижесін тексеруМақал\"",
+   "msg": "its content fills 26% of its screen; merge it or give it its visual (0.55 is the aim)",
+   "fix": "fill the section or make it a screen shorter",
+   "widths": [
+    1440
+   ],
+   "from": "layout",
+   "ids": [
+    "sparse"
+   ],
+   "wheres": [
+    "#methodology section.section.ground-surface \"Модельдің нәтижесін тексеруМақал\""
+   ],
+   "reason": "The layout checker measures the temporary stage of the unmodified iris-opens kit moment instead of all methodology content. Desktop screenshots show the explanation, three method steps, and the measured benchmark table occupying the section."
+  }
+ ],
+ "warnCount": 16,
+ "at": "2026-12-11T13:05:01.813Z"
+}

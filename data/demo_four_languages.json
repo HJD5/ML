@@ -1,0 +1,10 @@
+[
+  {"title":"Солнечная энергетика","abstract":"Солнечные панели преобразуют солнечный свет в электричество. Исследуется эффективность фотоэлектрических элементов и производство возобновляемой энергии.","language":"ru","reference_topic":"solar_energy"},
+  {"title":"Күн энергетикасы","abstract":"Күн панельдері күн сәулесін электр қуатына айналдырады. Фотоэлектрлік элементтердің тиімділігі мен жаңартылатын энергия өндірісі зерттеледі.","language":"kk","reference_topic":"solar_energy"},
+  {"title":"Solar energy","abstract":"Solar panels convert sunlight into electricity. The efficiency of photovoltaic cells and renewable energy production are investigated.","language":"en","reference_topic":"solar_energy"},
+  {"title":"Güneş enerjisi","abstract":"Güneş panelleri güneş ışığını elektriğe dönüştürür. Fotovoltaik hücrelerin verimliliği ve yenilenebilir enerji üretimi araştırılır.","language":"tr","reference_topic":"solar_energy"},
+  {"title":"Археология древних городов","abstract":"Археологические раскопки раскрывают историю древних городов. Анализируются керамика, погребения и культурное наследие античных поселений.","language":"ru","reference_topic":"archaeology"},
+  {"title":"Ежелгі қалалар археологиясы","abstract":"Археологиялық қазбалар ежелгі қалалардың тарихын ашады. Көне қоныстардың қыш ыдыстары, жерлеу орындары және мәдени мұрасы талданады.","language":"kk","reference_topic":"archaeology"},
+  {"title":"Archaeology of ancient cities","abstract":"Archaeological excavations reveal the history of ancient cities. Pottery, burials and the cultural heritage of ancient settlements are analysed.","language":"en","reference_topic":"archaeology"},
+  {"title":"Antik kentlerin arkeolojisi","abstract":"Arkeolojik kazılar antik kentlerin tarihini ortaya çıkarır. Antik yerleşimlerin çanak çömlekleri, mezarları ve kültürel mirası incelenir.","language":"tr","reference_topic":"archaeology"}
+]

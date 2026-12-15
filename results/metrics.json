@@ -1,0 +1,10 @@
+{
+  "articles": 100,
+  "removed_rows": 0,
+  "clusters": 8,
+  "features": 967,
+  "dimensions": 50,
+  "method": "lemma_lsa",
+  "silhouette_cosine": 0.05776609997431051,
+  "adjusted_rand_index": 0.2898948193243121
+}
